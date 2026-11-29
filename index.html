@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; frame-ancestors 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>Red Star Heating and Air | Residential HVAC in Port Hope &amp; Northumberland</title>
+<meta name="description" content="Red Star Heating and Air is a residential HVAC company in Port Hope, Ontario serving all of Northumberland: furnaces (gas, oil, propane, electric), air conditioners and heat pumps, water heaters and boilers, ductwork, gas piping, repairs and annual service. Call (905) 375-8339.">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#101114;--panel:#16171b;--panel2:#1e2025;--readout:#0a0b0d;--ink:#17181c;--paper:#eef0f2;--mut:#5b6068;--grey:#8a8f98;--line:#d8dade;--red:#c8102e;--redd:#9c0c24;--card:#fff}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3{font-family:"Arial Black","Segoe UI",system-ui,sans-serif;letter-spacing:.2px}
+a{color:var(--redd)}
+#intro{position:fixed;inset:0;background:var(--readout);color:#fff;display:flex;align-items:center;justify-content:center;z-index:60;transition:opacity .35s}
+.intro-in{text-align:left;padding:24px;max-width:560px;border-left:8px solid var(--red)}
+.intro-mark{font-family:ui-monospace,Menlo,Consolas,monospace;color:#f0667d;font-size:13px;letter-spacing:3px;margin:0 0 10px}
+.intro-name{font-size:clamp(34px,7vw,52px);margin:0 0 6px;font-weight:900;text-transform:uppercase;line-height:1.02}
+.intro-tag{margin:0 0 22px;color:#c9ccd2;font-size:16px;line-height:1.55}
+#introSkip{border:0;padding:12px 26px;font-weight:700;cursor:pointer;background:var(--red);color:#fff;font-size:16px}
+.topbar{background:var(--readout);color:#fff;padding:10px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:4px solid var(--red)}
+.topbar .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.topbar .brandbox{background:#e8e9eb;padding:4px 8px;line-height:0}
+.topbar .brandbox img{height:40px;width:auto}
+.topbar .brandname{font-weight:900;text-transform:uppercase;font-size:17px;letter-spacing:.6px;line-height:1.15}
+.topbar .brandname small{display:block;font-weight:400;font-size:12px;color:#b9bdc5;letter-spacing:2px}
+.topbar .tphone{margin-left:auto;font-size:19px;font-weight:800;color:#fff;text-decoration:none;white-space:nowrap}
+.topbar .lang{color:#fff;font-weight:700;text-decoration:none;border:2px solid #fff;padding:6px 14px}
+.hero{background:var(--bg);color:#fff}
+.hero-in{max-width:1120px;margin:0 auto;padding:58px 20px 50px;display:grid;grid-template-columns:1.45fr .75fr;gap:36px;align-items:center}
+.hero .kick{font-family:ui-monospace,Menlo,Consolas,monospace;color:#f0667d;letter-spacing:2.5px;text-transform:uppercase;font-size:13px;margin:0}
+.hero h1{font-size:clamp(38px,6.4vw,66px);line-height:1.0;margin:14px 0 16px;font-weight:900;text-transform:uppercase}
+.hero h1 .rd{color:var(--red)}
+.hero p.lede{font-size:18px;line-height:1.6;margin:0 0 22px;max-width:560px;color:#dde0e5}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.ctas a{padding:14px 22px;font-weight:800;text-decoration:none;font-size:16px}
+.cta-call{background:var(--red);color:#fff}.cta-form{background:#fff;color:var(--ink)}
+.logopanel{background:#e8e9eb;padding:22px 18px 16px;text-align:center;border-top:6px solid var(--red)}
+.logopanel img{width:100%;max-width:210px;height:auto}
+.logopanel p{color:#43464d;font-size:13px;margin:10px 0 0;line-height:1.5}
+.readout{background:var(--readout);border-top:1px solid #2a2c31}
+.readout-in{max-width:1120px;margin:0 auto;padding:13px 20px;display:flex;flex-wrap:wrap;gap:8px 26px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:#9aa0a9}
+.readout-in b{color:#fff}
+main{max-width:1120px;margin:0 auto;padding:0 20px 34px}
+.seclabel{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--redd);letter-spacing:2.5px;text-transform:uppercase;font-size:12.5px;margin:42px 0 4px}
+h2.sec{font-size:clamp(27px,4.4vw,38px);margin:4px 0 12px;line-height:1.1;text-transform:uppercase;font-weight:900}
+.thermo{background:var(--panel);color:#e8eaed;padding:24px;margin-top:6px;display:grid;grid-template-columns:230px 1fr;gap:26px;align-items:center}
+.dial{width:200px;height:200px;border-radius:50%;border:10px solid #2c2e34;background:var(--readout);margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px}
+.dial .dmode{font-family:"Arial Black",sans-serif;font-size:21px;text-transform:uppercase;line-height:1.1;color:#fff}
+.dial .dsub{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px;color:#f0667d;letter-spacing:1.5px;margin-top:8px;text-transform:uppercase}
+.thermo p.tintro{line-height:1.6;margin:0 0 16px;font-size:16px;color:#c9ccd2}
+.modegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.modegrid button{cursor:pointer;text-align:left;border:2px solid #35373e;background:var(--panel2);color:#fff;padding:14px;font-size:16px;font-weight:700;font-family:inherit}
+.modegrid button small{display:block;font-weight:400;font-size:13.5px;color:#a7abb3;margin-top:4px;line-height:1.45}
+.modegrid button.on{border-color:var(--red);background:#33121b}
+.panel{margin-top:14px;background:var(--readout);border-left:6px solid var(--red);padding:14px 16px;font-size:15.5px;line-height:1.6;color:#dde0e5}
+.panel a{color:#ff8296;font-weight:700}
+.fuelstrip{display:flex;flex-wrap:wrap;gap:0;border:2px solid var(--ink);margin-top:6px}
+.fuelstrip span{flex:1 1 120px;text-align:center;padding:13px 8px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;letter-spacing:2px;text-transform:uppercase;border-right:1px solid var(--line);background:var(--card)}
+.fuelstrip span:last-child{border-right:0}
+.fuelstrip span b{color:var(--red)}
+.ledger{border-top:3px solid var(--ink);margin-top:14px}
+.lrow{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:20px 4px;border-bottom:1px solid var(--line)}
+.lrow .tag{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--redd);letter-spacing:1.5px;text-transform:uppercase;padding-top:6px}
+.lrow h3{margin:0 0 6px;font-size:22px;text-transform:uppercase}
+.lrow p{margin:0;line-height:1.6;color:#2b2d33;font-size:15.5px}
+.callout{background:var(--panel);color:#e8eaed;padding:24px;border-left:8px solid var(--red)}
+.callout h3{margin:0 0 8px;font-size:22px;text-transform:uppercase;color:#fff}
+.callout p{margin:0;line-height:1.65;font-size:16px;color:#c9ccd2}
+.callout a{color:#ff8296;font-weight:700}
+.faq details{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);padding:12px 14px;margin:0 0 8px}
+.faq summary{font-weight:700;cursor:pointer;font-size:16px}
+.faq p{line-height:1.6;color:#23252b}
+.reqform{background:var(--card);border:2px solid var(--ink);padding:22px;margin-top:8px}
+.reqform p{line-height:1.6;color:#23252b}
+.reqform label{display:block;margin:12px 0 4px;font-weight:600}
+.reqform input,.reqform select,.reqform textarea{width:100%;padding:11px;border:1px solid #b6b9bf;font-size:16px;background:#fff;font-family:inherit}
+.sendbtn{margin-top:16px;border:0;padding:13px 26px;font-weight:800;cursor:pointer;background:var(--red);color:#fff;font-size:16px}
+.priv{font-size:13px;color:var(--mut)}
+footer{padding:26px 20px 96px;color:var(--mut);font-size:13.5px;line-height:1.65;max-width:1120px;margin:0 auto}
+footer a{color:var(--redd)}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--red);text-align:center;z-index:25}
+.callbar a{display:block;color:#fff;font-weight:800;text-decoration:none;padding:14px;font-size:17px}
+@media(max-width:820px){.hero-in{grid-template-columns:1fr}.thermo{grid-template-columns:1fr}.lrow{grid-template-columns:1fr;gap:6px}}
+@media(max-width:560px){.modegrid{grid-template-columns:1fr}.hero-in{padding:42px 16px 38px}main{padding:0 16px 24px}.topbar .tphone{margin-left:0;font-size:17px}}
+@media(prefers-reduced-motion:reduce){#intro{transition:none}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","name":"Red Star Heating and Air","telephone":"(905) 375-8339","email":"info@redstarheatingandair.ca","url":"https://redstarheatingandair.ca/","description":"Residential HVAC company based in Port Hope, Ontario, serving all of Northumberland and the surrounding area: furnaces, air conditioners and heat pumps, water heaters and boilers, ductwork and ventilation, gas piping, repairs and annual service, and new construction.","address":{"@type":"PostalAddress","addressLocality":"Port Hope","addressRegion":"ON","postalCode":"L1A 3V7","addressCountry":"CA"},"areaServed":["Port Hope","Northumberland County"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What services does Red Star Heating and Air offer?", "acceptedAnswer": {"@type": "Answer", "text": "Furnaces, air conditioners and heat pumps, water heaters and boilers, ductwork and ventilation including HRV/ERV, gas piping, repairs and annual service, and new construction HVAC, for homes in Port Hope and across Northumberland."}}, {"@type": "Question", "name": "What kinds of furnaces does Red Star work with?", "acceptedAnswer": {"@type": "Answer", "text": "Gas, oil, propane and electric furnaces. Their own site says they offer furnaces in all four fuels that fit every budget."}}, {"@type": "Question", "name": "Does Red Star install ductless systems and heat pumps?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Alongside standard air conditioners, their site names multi-zone ductless systems and heat pumps as solutions they offer for homes."}}, {"@type": "Question", "name": "Can Red Star replace a water heater or boiler?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Their site describes replacing an old tank with a new tankless system, and upgrading an inefficient boiler with a new high efficiency condensing system."}}, {"@type": "Question", "name": "Which areas does Red Star Heating and Air serve?", "acceptedAnswer": {"@type": "Answer", "text": "Red Star is based in Port Hope, Ontario and serves all of Northumberland and the surrounding area."}}, {"@type": "Question", "name": "How do I reach Red Star Heating and Air?", "acceptedAnswer": {"@type": "Answer", "text": "Call (905) 375-8339 or email info@redstarheatingandair.ca."}}]}</script>
+</head>
+<body>
+<div id="intro" role="dialog" aria-label="Red Star Heating and Air">
+  <div class="intro-in">
+    <p class="intro-mark">PORT HOPE · NORTHUMBERLAND</p>
+    <p class="intro-name">Red Star Heating and Air</p>
+    <p class="intro-tag">Residential heating, cooling and hot water for Port Hope and all of Northumberland: furnaces, heat pumps, boilers, ductwork and gas piping.</p>
+    <button id="introSkip" type="button">Skip intro</button>
+  </div>
+</div>
+<script>
+(function(){var k='intro_seen_red-star-heating',o=document.getElementById('intro');
+function hide(){o.style.opacity='0';setTimeout(function(){o.style.display='none'},350);try{sessionStorage.setItem(k,'1')}catch(e){}}
+try{if(sessionStorage.getItem(k)){o.style.display='none';return}}catch(e){}
+document.getElementById('introSkip').addEventListener('click',hide);
+setTimeout(hide,3400);})();
+</script>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Red Star Heating and Air home"><span class="brandbox"><img src="assets/logo.png" alt="Red Star Heating and Air logo, a red star over grey lettering, from the company's own website"></span><span class="brandname">Red Star<small>Heating and Air</small></span></a>
+  <a class="tphone" href="tel:+19053758339">(905) 375-8339</a>
+  <a class="lang" href="fr/" hreflang="fr">FR</a>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kick">Port Hope · All of Northumberland</p>
+      <h1>No heat, no cooling, no hot water? <span class="rd">Start here.</span></h1>
+      <p class="lede">Red Star Heating and Air is a residential HVAC company based in Port Hope serving all of Northumberland and the surrounding area: furnaces in four fuels, air conditioners and heat pumps, water heaters and boilers, plus the ductwork and gas piping behind them.</p>
+      <div class="ctas"><a class="cta-call" href="tel:+19053758339">Call (905) 375-8339</a><a class="cta-form" href="#request">Request service</a></div>
+    </div>
+    <div class="logopanel"><img src="assets/logo.png" alt="The Red Star Heating and Air logo exactly as published on the company's own website"><p>Their own logo, untouched. This preview uses no stock photos: Red Star publishes no photos of its own crew or jobs, so none are faked here.</p></div>
+  </div>
+  <div class="readout"><div class="readout-in"><span>BASE <b>Port Hope, ON</b></span><span>AREA <b>All of Northumberland</b></span><span>WORK <b>Residential HVAC</b></span><span>PHONE <b>(905) 375-8339</b></span></div></div>
+</section>
+
+<main>
+<p class="seclabel">Comfort dial · set what the house needs</p>
+<h2 class="sec">What is the house asking for?</h2>
+<section class="thermo" id="picker">
+  <div class="dial" aria-hidden="true"><div class="dmode" id="dialMode">Set the dial</div><div class="dsub" id="dialSub">Red Star · Port Hope</div></div>
+  <div>
+    <p class="tintro">Turn the dial to the problem. Every setting is a service Red Star lists on its own site, and your pick sets up the request form at the bottom of this page.</p>
+    <div class="modegrid" id="pickGrid">
+      <button type="button" data-key="heating">Heating<small>The furnace quit, or it is time for a new one.</small></button>
+      <button type="button" data-key="cooling">Cooling<small>Air conditioning, heat pumps and ductless systems.</small></button>
+      <button type="button" data-key="water">Hot water<small>Tanks, tankless water heaters and boilers.</small></button>
+      <button type="button" data-key="air">Air quality<small>Ductwork, ventilation and HRV/ERV systems.</small></button>
+    </div>
+    <div class="panel" id="panel">No setting yet. If the house has no heat in deep cold, skip the dial and call <a href="tel:+19053758339">(905) 375-8339</a> directly.</div>
+  </div>
+</section>
+
+<p class="seclabel">Four fuels · from Red Star's own furnace list</p>
+<h2 class="sec">Furnaces that fit the house</h2>
+<div class="fuelstrip"><span><b>■</b> Gas</span><span><b>■</b> Oil</span><span><b>■</b> Propane</span><span><b>■</b> Electric</span></div>
+<section class="ledger">
+  <div class="lrow"><div class="tag">Furnaces</div><div><h3>Heat, in whichever fuel you burn</h3><p>Gas, oil, propane, and electric furnaces that fit every budget, in Red Star's own words. Repairs and annual service cover all makes and models, so the existing furnace gets looked after too.</p></div></div>
+  <div class="lrow"><div class="tag">Cooling</div><div><h3>Air conditioners and heat pumps</h3><p>Whether a simple air conditioner or multi-zone ductless system, Red Star says it has a solution for your home. Heat pumps sit on the same list, for houses weighing heating and cooling in one unit.</p></div></div>
+  <div class="lrow"><div class="tag">Hot water</div><div><h3>Water heaters and boilers</h3><p>Replace that old tank in your basement with a new tankless system, or upgrade your inefficient boiler with a new high efficiency condensing system.</p></div></div>
+  <div class="lrow"><div class="tag">Airflow</div><div><h3>Ductwork and ventilation</h3><p>Ductwork and ventilation work including HRV/ERV systems, plus repairs and alterations to what is already in the house.</p></div></div>
+  <div class="lrow"><div class="tag">Gas lines</div><div><h3>Gas piping</h3><p>BBQ lines to underground services and everything in-between, as Red Star puts it on its own services list.</p></div></div>
+  <div class="lrow"><div class="tag">New builds</div><div><h3>New construction</h3><p>Building your dream home? From initial design to final installation, Red Star helps every step of the way to make sure you get the proper heating and cooling system for your needs.</p></div></div>
+</section>
+
+<p class="seclabel">The company · in its own words</p>
+<h2 class="sec">Local, residential, one call</h2>
+<section class="callout">
+  <h3>Not sure it is on the list?</h3>
+  <p>Red Star's own site closes with this: "Have a project in mind you don't see listed? Give us a call and if we can't handle it we will gladly recommend somebody that can!" That is the whole pitch: a Port Hope company, residential work, all of Northumberland. Call <a href="tel:+19053758339">(905) 375-8339</a> or email info@redstarheatingandair.ca.</p>
+</section>
+
+<p class="seclabel">Asked often</p>
+<h2 class="sec">Questions, answered</h2>
+<section class="faq"><details><summary>What services does Red Star Heating and Air offer?</summary><p>Furnaces, air conditioners and heat pumps, water heaters and boilers, ductwork and ventilation including HRV/ERV, gas piping, repairs and annual service, and new construction HVAC, for homes in Port Hope and across Northumberland.</p></details><details><summary>What kinds of furnaces does Red Star work with?</summary><p>Gas, oil, propane and electric furnaces. Their own site says they offer furnaces in all four fuels that fit every budget.</p></details><details><summary>Does Red Star install ductless systems and heat pumps?</summary><p>Yes. Alongside standard air conditioners, their site names multi-zone ductless systems and heat pumps as solutions they offer for homes.</p></details><details><summary>Can Red Star replace a water heater or boiler?</summary><p>Yes. Their site describes replacing an old tank with a new tankless system, and upgrading an inefficient boiler with a new high efficiency condensing system.</p></details><details><summary>Which areas does Red Star Heating and Air serve?</summary><p>Red Star is based in Port Hope, Ontario and serves all of Northumberland and the surrounding area.</p></details><details><summary>How do I reach Red Star Heating and Air?</summary><p>Call (905) 375-8339 or email info@redstarheatingandair.ca.</p></details></section>
+
+<p class="seclabel">Last step · send the request</p>
+<section class="reqform" id="request">
+  <h2 class="sec">Request service</h2>
+  <p>Tell Red Star what the house needs. Prefer to talk it through? Call <a href="tel:+19053758339">(905) 375-8339</a>.</p>
+  <form action="https://formsubmit.co/info@redstarheatingandair.ca" method="POST">
+    <input type="hidden" name="_subject" value="Website request - Red Star Heating and Air preview">
+    <label for="f-name">Your name</label><input id="f-name" name="name" type="text" required autocomplete="name">
+    <label for="f-email">Email address</label><input id="f-email" name="email" type="email" required autocomplete="email">
+    <label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
+    <label for="f-svc">What do you need?</label>
+    <select id="f-svc" name="service">
+      <option>Furnace or heating</option><option>Air conditioner or heat pump</option><option>Water heater or boiler</option><option>Ductwork, ventilation or HRV/ERV</option><option>Gas piping</option><option>Repair or annual service</option><option>New construction</option><option>Something else</option>
+    </select>
+    <label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="4"></textarea>
+    <button class="sendbtn" type="submit">Send request</button>
+    <p class="priv">Your details go only to Red Star Heating and Air at info@redstarheatingandair.ca so they can reply to your request. Nothing is sold or shared.</p>
+  </form>
+</section>
+</main>
+<footer>
+  <p>Red Star Heating and Air · Lakeshore Road, Port Hope, ON L1A 3V7 · <a href="tel:+19053758339">(905) 375-8339</a> · info@redstarheatingandair.ca</p>
+  <p>Photo note: this preview was built from the information Red Star Heating and Air publishes on its own website. Their site carries no photos of their own crew or jobs, so this preview uses their real logo and no substitute photography; photos of their own work can be added at build time. Red Star publishes no street number, business hours or founding year on its own website, so none are shown here.</p>
+  <p>© <span data-year>2026</span> Red Star Heating and Air. All rights reserved.</p>
+  <p><a href="https://web.danbenoit.com" target="_blank" rel="noopener">Website created and hosted by Dan Benoit Web</a></p>
+</footer>
+<div class="callbar"><a href="tel:+19053758339">Tap to call (905) 375-8339</a></div>
+<script>
+(function(){
+var notes={
+"heating":{svc:"Furnace or heating",mode:"Heating",sub:"Gas · Oil · Propane · Electric",text:"Heating is Red Star's first service: gas, oil, propane and electric furnaces, plus repairs and annual service on all makes and models. The form below is set to Furnace or heating."},
+"cooling":{svc:"Air conditioner or heat pump",mode:"Cooling",sub:"A/C · Heat pumps · Ductless",text:"From a simple air conditioner to a multi-zone ductless system, cooling is on Red Star's own list, heat pumps included. The form below is set to Air conditioner or heat pump."},
+"water":{svc:"Water heater or boiler",mode:"Hot water",sub:"Tank · Tankless · Boilers",text:"Red Star replaces old tanks with new tankless systems and upgrades inefficient boilers to high efficiency condensing systems. The form below is set to Water heater or boiler."},
+"air":{svc:"Ductwork, ventilation or HRV/ERV",mode:"Air quality",sub:"Ductwork · HRV / ERV",text:"Ductwork and ventilation, including HRV/ERV systems and repairs or alterations to existing ductwork, are listed services at Red Star. The form below is set to match."}
+};
+var grid=document.getElementById('pickGrid'),panel=document.getElementById('panel'),sel=document.getElementById('f-svc'),msg=document.getElementById('f-msg'),dm=document.getElementById('dialMode'),ds=document.getElementById('dialSub');
+grid.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+grid.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+var n=notes[b.getAttribute('data-key')];sel.value=n.svc;dm.textContent=n.mode;ds.textContent=n.sub;
+panel.innerHTML=n.text+' In a hurry? Call <a href="tel:+19053758339">(905) 375-8339</a>.';
+msg.value='Comfort dial: '+b.childNodes[0].textContent.trim()+'. ';
+});});
+})();
+</script>
+<script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
+</body>
+</html>
